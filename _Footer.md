@@ -1,0 +1,1 @@
+[https://tricx.de/pi-scripts/StarAberrationDiagnostics/](https://tricx.de/pi-scripts/StarAberrationDiagnostics/) · GNU GPL v3 or later · Generated from the handbook sources by wiki-src/make-wiki.py - edit those, not this page.
